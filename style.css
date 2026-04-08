@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: rgb(234, 230, 228);
+    justify-content: center;
+    text-align: start;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    position: fixed;
+    background-color: black;
+    overflow: hidden;
+    top: 0;
+    width: 100%;
+    padding: 10px 60px;
+}
+
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+
+nav a {
+    color: rgb(234, 230, 228);
+    text-decoration: none;
+    margin: 25px;
+    font-weight: 700;
+    font-size: 15.84px;
+}
+
+
+nav a:hover {
+    color: rgb(255, 199, 38);
+    text-decoration: underline;
+}
+
+
+.blog {
+    color: rgb(255, 199, 38);
+}
+
+
+.button {
+    padding: 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: COLOR(SRGB 0.808157 0.176784 0.176784);
+    color: white;
+}
+
+
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 200px 20px 0;
+    margin: 0 auto;
+    text-align: start;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.page_text {
+    max-width: 800px;
+}
+
+
+.fst {
+    font-size: 49.5px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+
+.sec {
+    font-size: 27px;
+    font-weight: 400;
+    color: rgb(234, 230, 228);
+    margin-bottom: 30px;
+}
+
+.th a {
+    color: rgb(234, 230, 228);
+    text-decoration: none;
+    margin-left: 20px;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+
+.th a:hover {
+    background-color: rgb(255, 231, 163);
+    color: black;
+}
+
+
+#kit {
+    color: rgb(234, 230, 228);
+    text-decoration: none;
+    font-size: 31.5px;
+    font-weight: 700;
+}
+
+#kit:hover {
+    color: rgb(255, 199, 38);
+}
+
+#p {
+    line-height: 1.5;
+    margin-top: 10px;
+    font-size: 20.25px;
+    font-weight: 400;
+}
+
+#sv {
+    margin-top: 15px;
+}
+
+#sv a {
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    color: rgb(255, 231, 163);
+    margin-top: 20px;
+
+}
+
+
+#sv a:hover {
+    color: rgb(255, 199, 38);
+}
+
+#pod {
+    margin-top: 20px;
+
+}
+
+#pod a {
+    text-decoration: none;
+    color: rgb(234, 230, 228);
+    font-size: 15.84px;
+    font-weight: 700;
+}
+
+
+#pod a:hover {
+    color: rgb(255, 199, 38);
+}
+
+#sig {
+    background-color: rgb(47, 28, 28);
+    margin-top: 50px;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+#sig h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: rgb(250, 249, 249);
+    margin-bottom: 20px;
+}
+
+#sig label {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(234, 230, 228);
+    margin-left: 10px;
+}
+
+#sig input {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    outline: none;
+    padding: 5px 0;
+    width: 70%;
+}
+
+
+#sig button {
+    padding: 20px;
+    border-radius: 40px;
+    background-color: COLOR(SRGB 0.808157 0.176784 0.176784);
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+    width: 20%;
+}
+
+#ways {
+    font-size: 18px;
+    font-weight: 400;
+    margin-left: 30px;
+    margin-bottom: 50px;
+}
+
+
+#re {
+    line-height: 1.5;
+    margin-top: 10px;
+    font-size: 20.25px;
+    font-weight: 400;
+}
+
+
+#an {
+    margin-top: 15px;
+}
+
+#an a {
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    color: rgb(255, 231, 163);
+    margin-top: 20px;
+
+}
+
+
+#an a:hover {
+    color: rgb(255, 199, 38);
+}
+
+#ds {
+    margin-top: 20px;
+
+}
+
+#ds a {
+    text-decoration: none;
+    color: rgb(234, 230, 228);
+    font-size: 15.84px;
+    font-weight: 700;
+}
+
+#ds a:hover {
+    color: rgb(255, 199, 38);
+}
+
+
+#ch {
+    margin-top: 15px;
+}
+
+#ch a {
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    color: rgb(255, 231, 163);
+    margin-top: 20px;
+
+}
+
+
+#ch a:hover {
+    color: rgb(255, 199, 38);
+}
+
+.sec a {
+    color: rgb(255, 231, 163);
+}
+
+.sec a:hover {
+    text-decoration: none;
+    color: rgb(255, 199, 38);
+
+}
